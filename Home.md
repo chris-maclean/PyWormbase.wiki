@@ -26,7 +26,7 @@ If you use PyWormbase and are experiencing problems with the package, or if you 
 A note: `PyWormbase` is a wrapper around the WormBase ParaSite REST API. This API is subject to change and so both the content and format of the responses may change infrequently. While every effort will be made to keep this package aligned with the output of the REST API, it is still possible for scripts relying on this package to change their execution results even if no code changes were made. If you use `PyWormbase` and notice a change in a function's execution, please open an issue on Github.
 
 ## License
-PyWormbase is free and open-source, licensed under the MIT license. If you are using this software academically or professionally, please acknowledge this package and my Github page, https://github.com/c-anna, somewhere in your final product. 
+PyWormbase is free and open-source, licensed under the GPLv3 license. If you are using this software academically or professionally, please acknowledge this package and my Github page, https://github.com/c-anna, somewhere in your final product. 
 
 ```
      . .  .  .  . . .
